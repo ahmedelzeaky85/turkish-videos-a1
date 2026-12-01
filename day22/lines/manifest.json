@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "tr-a1-day22-s01",
+   "fr": "Gidiyorum.",
+   "ar": "أنا رايح",
+   "bytes": 7872
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "tr-a1-day22-s02",
+   "fr": "Geliyorum.",
+   "ar": "أنا جاي",
+   "bytes": 7872
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "tr-a1-day22-s03",
+   "fr": "Yapıyorum.",
+   "ar": "بعمل",
+   "bytes": 8832
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "tr-a1-day22-s04",
+   "fr": "İstiyorum.",
+   "ar": "عايز",
+   "bytes": 9024
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "tr-a1-day22-s05",
+   "fr": "Biliyorum.",
+   "ar": "أعرف",
+   "bytes": 8832
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "tr-a1-day22-s06",
+   "fr": "Görüyorum.",
+   "ar": "بشوف",
+   "bytes": 8448
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "tr-a1-day22-s07",
+   "fr": "Alıyorum.",
+   "ar": "باخد",
+   "bytes": 7872
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "tr-a1-day22-s08",
+   "fr": "Veriyorum.",
+   "ar": "بدي",
+   "bytes": 8832
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "tr-a1-day22-s09",
+   "fr": "Okuyorum ve yazıyorum.",
+   "ar": "بقرا وبكتب",
+   "bytes": 15744
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "tr-a1-day22-s10",
+   "fr": "Anlıyorum.",
+   "ar": "فاهم",
+   "bytes": 7872
+  }
+ ]
+}

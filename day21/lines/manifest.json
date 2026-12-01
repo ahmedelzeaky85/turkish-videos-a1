@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "tr-a1-day21-s01",
+   "fr": "Bu nedir?",
+   "ar": "ده إيه؟",
+   "bytes": 9408
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "tr-a1-day21-s02",
+   "fr": "Kim o?",
+   "ar": "مين ده؟",
+   "bytes": 7104
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "tr-a1-day21-s03",
+   "fr": "Neden geç kaldın?",
+   "ar": "ليه اتأخرت؟",
+   "bytes": 11712
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "tr-a1-day21-s04",
+   "fr": "Ne zaman geliyorsun?",
+   "ar": "إمتى جاي؟",
+   "bytes": 11328
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "tr-a1-day21-s05",
+   "fr": "Nerede oturuyorsun?",
+   "ar": "ساكن فين؟",
+   "bytes": 10944
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "tr-a1-day21-s06",
+   "fr": "Nasıl gidiyorsun?",
+   "ar": "بتروح إزاي؟",
+   "bytes": 9792
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "tr-a1-day21-s07",
+   "fr": "Kaç kişisiniz?",
+   "ar": "كام واحد انتم؟",
+   "bytes": 11328
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "tr-a1-day21-s08",
+   "fr": "Hangisi senin?",
+   "ar": "أنهي واحد بتاعك؟",
+   "bytes": 9408
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "tr-a1-day21-s09",
+   "fr": "Yardım edebilir miyim?",
+   "ar": "أقدر أساعدك؟",
+   "bytes": 11712
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "tr-a1-day21-s10",
+   "fr": "Tekrar eder misin?",
+   "ar": "ممكن تعيد؟",
+   "bytes": 11712
+  }
+ ]
+}
