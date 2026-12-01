@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 7,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day07-line001.mp3",
+   "sentence_id": "tr-a1-day07-s01",
+   "fr": "Bugün pazartesi.",
+   "ar": "النهارده الإتنين",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day07-line002.mp3",
+   "sentence_id": "tr-a1-day07-s02",
+   "fr": "Yarın salı.",
+   "ar": "بكرة التلات",
+   "bytes": 9792
+  },
+  {
+   "line": 3,
+   "file": "day07-line003.mp3",
+   "sentence_id": "tr-a1-day07-s03",
+   "fr": "Dün pazar günüydü.",
+   "ar": "إمبارح كان الأحد",
+   "bytes": 13632
+  },
+  {
+   "line": 4,
+   "file": "day07-line004.mp3",
+   "sentence_id": "tr-a1-day07-s04",
+   "fr": "Cuma günü okula gitmiyorum.",
+   "ar": "يوم الجمعة مش بروح المدرسة",
+   "bytes": 14208
+  },
+  {
+   "line": 5,
+   "file": "day07-line005.mp3",
+   "sentence_id": "tr-a1-day07-s05",
+   "fr": "Hafta sonu evdeyim.",
+   "ar": "في الويك إند أنا في البيت",
+   "bytes": 11712
+  },
+  {
+   "line": 6,
+   "file": "day07-line006.mp3",
+   "sentence_id": "tr-a1-day07-s06",
+   "fr": "Perşembe günü toplantı var.",
+   "ar": "يوم الخميس فيه اجتماع",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day07-line007.mp3",
+   "sentence_id": "tr-a1-day07-s07",
+   "fr": "Bir haftada yedi gün var.",
+   "ar": "في الأسبوع سبع أيام",
+   "bytes": 15168
+  },
+  {
+   "line": 8,
+   "file": "day07-line008.mp3",
+   "sentence_id": "tr-a1-day07-s08",
+   "fr": "Çarşamba günü çalışıyorum.",
+   "ar": "يوم الأربع بشتغل",
+   "bytes": 13824
+  },
+  {
+   "line": 9,
+   "file": "day07-line009.mp3",
+   "sentence_id": "tr-a1-day07-s09",
+   "fr": "Cumartesi günü arkadaşlarımla buluşuyorum.",
+   "ar": "يوم السبت بقابل أصحابي",
+   "bytes": 19392
+  },
+  {
+   "line": 10,
+   "file": "day07-line010.mp3",
+   "sentence_id": "tr-a1-day07-s10",
+   "fr": "Bugün günlerden ne?",
+   "ar": "النهارده إيه؟",
+   "bytes": 10752
+  }
+ ]
+}

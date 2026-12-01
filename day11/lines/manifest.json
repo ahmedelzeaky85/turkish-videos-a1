@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 11,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day11-line001.mp3",
+   "sentence_id": "tr-a1-day11-s01",
+   "fr": "Bunu istiyorum.",
+   "ar": "عايز ده",
+   "bytes": 9408
+  },
+  {
+   "line": 2,
+   "file": "day11-line002.mp3",
+   "sentence_id": "tr-a1-day11-s02",
+   "fr": "Kaç lira?",
+   "ar": "بكام ليرة؟",
+   "bytes": 7872
+  },
+  {
+   "line": 3,
+   "file": "day11-line003.mp3",
+   "sentence_id": "tr-a1-day11-s03",
+   "fr": "İndirim var mı?",
+   "ar": "فيه خصم؟",
+   "bytes": 9408
+  },
+  {
+   "line": 4,
+   "file": "day11-line004.mp3",
+   "sentence_id": "tr-a1-day11-s04",
+   "fr": "Başka rengi var mı?",
+   "ar": "فيه لون تاني؟",
+   "bytes": 12672
+  },
+  {
+   "line": 5,
+   "file": "day11-line005.mp3",
+   "sentence_id": "tr-a1-day11-s05",
+   "fr": "Bu çok küçük.",
+   "ar": "ده صغير أوي",
+   "bytes": 11904
+  },
+  {
+   "line": 6,
+   "file": "day11-line006.mp3",
+   "sentence_id": "tr-a1-day11-s06",
+   "fr": "Daha büyüğü var mı?",
+   "ar": "فيه أكبر؟",
+   "bytes": 11904
+  },
+  {
+   "line": 7,
+   "file": "day11-line007.mp3",
+   "sentence_id": "tr-a1-day11-s07",
+   "fr": "Tamam, bunu alıyorum.",
+   "ar": "تمام هاخد ده",
+   "bytes": 14208
+  },
+  {
+   "line": 8,
+   "file": "day11-line008.mp3",
+   "sentence_id": "tr-a1-day11-s08",
+   "fr": "Poşet lazım mı?",
+   "ar": "محتاج كيس؟",
+   "bytes": 10752
+  },
+  {
+   "line": 9,
+   "file": "day11-line009.mp3",
+   "sentence_id": "tr-a1-day11-s09",
+   "fr": "Marketten süt alıyorum.",
+   "ar": "باشتري لبن من السوبر ماركت",
+   "bytes": 11904
+  },
+  {
+   "line": 10,
+   "file": "day11-line010.mp3",
+   "sentence_id": "tr-a1-day11-s10",
+   "fr": "Mağaza saat kaçta kapanıyor?",
+   "ar": "المحل بيقفل الساعة كام؟",
+   "bytes": 15552
+  }
+ ]
+}
