@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 1,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day01-line001.mp3",
+   "sentence_id": "tr-a1-day01-s01",
+   "fr": "Merhaba!",
+   "ar": "مرحباً",
+   "bytes": 6912
+  },
+  {
+   "line": 2,
+   "file": "day01-line002.mp3",
+   "sentence_id": "tr-a1-day01-s02",
+   "fr": "Günaydın!",
+   "ar": "صباح الخير",
+   "bytes": 9408
+  },
+  {
+   "line": 3,
+   "file": "day01-line003.mp3",
+   "sentence_id": "tr-a1-day01-s03",
+   "fr": "İyi akşamlar!",
+   "ar": "مساء الخير",
+   "bytes": 11328
+  },
+  {
+   "line": 4,
+   "file": "day01-line004.mp3",
+   "sentence_id": "tr-a1-day01-s04",
+   "fr": "Nasılsın?",
+   "ar": "إزيك؟",
+   "bytes": 10368
+  },
+  {
+   "line": 5,
+   "file": "day01-line005.mp3",
+   "sentence_id": "tr-a1-day01-s05",
+   "fr": "İyiyim, teşekkürler.",
+   "ar": "كويس شكراً",
+   "bytes": 13248
+  },
+  {
+   "line": 6,
+   "file": "day01-line006.mp3",
+   "sentence_id": "tr-a1-day01-s06",
+   "fr": "Ya sen?",
+   "ar": "وإنت؟",
+   "bytes": 6912
+  },
+  {
+   "line": 7,
+   "file": "day01-line007.mp3",
+   "sentence_id": "tr-a1-day01-s07",
+   "fr": "Benim adım Sara.",
+   "ar": "اسمي سارة",
+   "bytes": 11328
+  },
+  {
+   "line": 8,
+   "file": "day01-line008.mp3",
+   "sentence_id": "tr-a1-day01-s08",
+   "fr": "Senin adın ne?",
+   "ar": "اسمك إيه؟",
+   "bytes": 10752
+  },
+  {
+   "line": 9,
+   "file": "day01-line009.mp3",
+   "sentence_id": "tr-a1-day01-s09",
+   "fr": "Memnun oldum!",
+   "ar": "تشرفت",
+   "bytes": 9984
+  },
+  {
+   "line": 10,
+   "file": "day01-line010.mp3",
+   "sentence_id": "tr-a1-day01-s10",
+   "fr": "Hoşça kal!",
+   "ar": "مع السلامة",
+   "bytes": 9024
+  }
+ ]
+}

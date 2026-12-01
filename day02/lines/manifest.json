@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "tr-a1-day02-s01",
+   "fr": "Ben Ahmet.",
+   "ar": "أنا أحمد",
+   "bytes": 9024
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "tr-a1-day02-s02",
+   "fr": "Ben Mısırlıyım.",
+   "ar": "أنا مصري",
+   "bytes": 9792
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "tr-a1-day02-s03",
+   "fr": "Nerelisin?",
+   "ar": "إنت منين؟",
+   "bytes": 8448
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "tr-a1-day02-s04",
+   "fr": "Kahire'de yaşıyorum.",
+   "ar": "أنا ساكن في القاهرة",
+   "bytes": 11712
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "tr-a1-day02-s05",
+   "fr": "Yirmi yaşındayım.",
+   "ar": "عمري عشرين سنة",
+   "bytes": 9024
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "tr-a1-day02-s06",
+   "fr": "Kaç yaşındasın?",
+   "ar": "عمرك كام؟",
+   "bytes": 10944
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "tr-a1-day02-s07",
+   "fr": "Arapça konuşuyorum.",
+   "ar": "بتكلم عربي",
+   "bytes": 10752
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "tr-a1-day02-s08",
+   "fr": "Türkçe öğreniyorum.",
+   "ar": "بتعلم تركي",
+   "bytes": 11328
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "tr-a1-day02-s09",
+   "fr": "İngilizce biliyor musun?",
+   "ar": "بتعرف إنجليزي؟",
+   "bytes": 12864
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "tr-a1-day02-s10",
+   "fr": "Biraz.",
+   "ar": "شوية",
+   "bytes": 6912
+  }
+ ]
+}

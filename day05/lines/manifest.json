@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "tr-a1-day05-s01",
+   "fr": "Araba kırmızı.",
+   "ar": "العربية حمرا",
+   "bytes": 11712
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "tr-a1-day05-s02",
+   "fr": "Gökyüzü mavi.",
+   "ar": "السما زرقا",
+   "bytes": 12672
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "tr-a1-day05-s03",
+   "fr": "Yeni bir telefonum var.",
+   "ar": "عندي موبايل جديد",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "tr-a1-day05-s04",
+   "fr": "Çanta siyah.",
+   "ar": "الشنطة سودا",
+   "bytes": 10944
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "tr-a1-day05-s05",
+   "fr": "Kitap masanın üstünde.",
+   "ar": "الكتاب على الترابيزة",
+   "bytes": 14592
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "tr-a1-day05-s06",
+   "fr": "Kalem sarı.",
+   "ar": "القلم أصفر",
+   "bytes": 11712
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "tr-a1-day05-s07",
+   "fr": "Bu büyük bir köpek.",
+   "ar": "ده كلب كبير",
+   "bytes": 12672
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "tr-a1-day05-s08",
+   "fr": "Çiçek çok güzel.",
+   "ar": "الوردة حلوة أوي",
+   "bytes": 10752
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "tr-a1-day05-s09",
+   "fr": "Anahtarım nerede?",
+   "ar": "فين مفتاحي؟",
+   "bytes": 11904
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "tr-a1-day05-s10",
+   "fr": "İşte orada!",
+   "ar": "أهو هناك!",
+   "bytes": 8832
+  }
+ ]
+}

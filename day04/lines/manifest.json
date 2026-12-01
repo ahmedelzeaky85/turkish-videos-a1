@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "tr-a1-day04-s01",
+   "fr": "İki kedim var.",
+   "ar": "عندي قطتين",
+   "bytes": 9984
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "tr-a1-day04-s02",
+   "fr": "Bu beş lira.",
+   "ar": "ده بخمس ليرات",
+   "bytes": 9792
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "tr-a1-day04-s03",
+   "fr": "Bu ne kadar?",
+   "ar": "ده بكام؟",
+   "bytes": 9792
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "tr-a1-day04-s04",
+   "fr": "Saat on.",
+   "ar": "الساعة عشرة",
+   "bytes": 9024
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "tr-a1-day04-s05",
+   "fr": "Numaram sıfır bir bir.",
+   "ar": "رقمي صفر واحد واحد",
+   "bytes": 15552
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "tr-a1-day04-s06",
+   "fr": "Üç kitap lazım.",
+   "ar": "محتاج تلات كتب",
+   "bytes": 10752
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "tr-a1-day04-s07",
+   "fr": "Burada yirmi öğrenci var.",
+   "ar": "هنا عشرين طالب",
+   "bytes": 16128
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "tr-a1-day04-s08",
+   "fr": "Bu çok pahalı.",
+   "ar": "ده غالي أوي",
+   "bytes": 11904
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "tr-a1-day04-s09",
+   "fr": "Bir kahve lütfen.",
+   "ar": "قهوة من فضلك",
+   "bytes": 9792
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "tr-a1-day04-s10",
+   "fr": "İki çay lütfen.",
+   "ar": "اتنين شاي من فضلك",
+   "bytes": 10752
+  }
+ ]
+}
