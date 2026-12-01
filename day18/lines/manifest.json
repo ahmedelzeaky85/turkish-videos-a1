@@ -1,0 +1,168 @@
+{
+ "level": "a1",
+ "day": 18,
+ "count": 20,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "tr-a1-day18-s01",
+   "fr": "Ömer, hafta sonu ne yapıyorsun?",
+   "ar": "عمر هتعمل إيه في الويك إند؟",
+   "bytes": 18048
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "tr-a1-day18-s02",
+   "fr": "Cumartesi günü arkadaşlarımla buluşuyorum.",
+   "ar": "يوم السبت هقابل أصحابي",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "tr-a1-day18-s03",
+   "fr": "Ne yapıyorsunuz?",
+   "ar": "هتعملوا إيه؟",
+   "bytes": 11904
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "tr-a1-day18-s04",
+   "fr": "Futbol oynuyoruz. Sen ne yapıyorsun?",
+   "ar": "هنلعب كورة. وإنتي هتعملي إيه؟",
+   "bytes": 18624
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "tr-a1-day18-s05",
+   "fr": "Ben alışverişe gidiyorum.",
+   "ar": "أنا هروح أتسوق",
+   "bytes": 14592
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "tr-a1-day18-s06",
+   "fr": "Ne alıyorsun?",
+   "ar": "هتشتري إيه؟",
+   "bytes": 8832
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "tr-a1-day18-s07",
+   "fr": "Yeni bir elbise ve ayakkabı alıyorum.",
+   "ar": "فستان جديد وجزمة",
+   "bytes": 18624
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "tr-a1-day18-s08",
+   "fr": "Ayakkabı numaran kaç?",
+   "ar": "مقاس جزمتك كام؟",
+   "bytes": 12864
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "tr-a1-day18-s09",
+   "fr": "Otuz sekiz.",
+   "ar": "تمانية وتلاتين",
+   "bytes": 10368
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "tr-a1-day18-s10",
+   "fr": "Pazar günü ne yapıyorsun?",
+   "ar": "ويوم الأحد هتعملي إيه؟",
+   "bytes": 13824
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "tr-a1-day18-s11",
+   "fr": "Pazar günü evdeyim. Kitap okuyorum.",
+   "ar": "يوم الأحد أنا في البيت. بقرا",
+   "bytes": 20544
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "tr-a1-day18-s12",
+   "fr": "Hava güzel olacak. Parka gidelim mi?",
+   "ar": "الجو هيبقى حلو. نروح الحديقة؟",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "tr-a1-day18-s13",
+   "fr": "Olur, çok güzel olur!",
+   "ar": "أوكي هيبقى حلو أوي",
+   "bytes": 16704
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "tr-a1-day18-s14",
+   "fr": "Saat kaçta buluşalım?",
+   "ar": "نتقابل الساعة كام؟",
+   "bytes": 13824
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "tr-a1-day18-s15",
+   "fr": "Saat on bire çeyrek var, uygun mu?",
+   "ar": "الساعة إحداشر إلا ربع مناسب؟",
+   "bytes": 19392
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "tr-a1-day18-s16",
+   "fr": "Tamam, uygun.",
+   "ar": "تمام مناسب",
+   "bytes": 13248
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "tr-a1-day18-s17",
+   "fr": "Park nerede? Yakın mı?",
+   "ar": "الحديقة فين؟ قريبة؟",
+   "bytes": 15552
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "tr-a1-day18-s18",
+   "fr": "Evet, ev yakınında. Yürüyerek gidebiliriz.",
+   "ar": "أيوه جنب البيت نقدر نمشي",
+   "bytes": 26112
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "tr-a1-day18-s19",
+   "fr": "Harika! Pazar günü görüşürüz.",
+   "ar": "رائع! نتقابل الأحد",
+   "bytes": 20544
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "tr-a1-day18-s20",
+   "fr": "Görüşürüz!",
+   "ar": "نتقابل",
+   "bytes": 7488
+  }
+ ]
+}
