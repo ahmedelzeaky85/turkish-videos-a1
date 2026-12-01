@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 15,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day15-line001.mp3",
+   "sentence_id": "tr-a1-day15-s01",
+   "fr": "Otobüs durağı nerede?",
+   "ar": "فين موقف الأتوبيس؟",
+   "bytes": 12672
+  },
+  {
+   "line": 2,
+   "file": "day15-line002.mp3",
+   "sentence_id": "tr-a1-day15-s02",
+   "fr": "Metroyla gidiyorum.",
+   "ar": "بروح بالمترو",
+   "bytes": 10752
+  },
+  {
+   "line": 3,
+   "file": "day15-line003.mp3",
+   "sentence_id": "tr-a1-day15-s03",
+   "fr": "Bilet ne kadar?",
+   "ar": "التذكرة بكام؟",
+   "bytes": 10368
+  },
+  {
+   "line": 4,
+   "file": "day15-line004.mp3",
+   "sentence_id": "tr-a1-day15-s04",
+   "fr": "Tren saat kaçta kalkıyor?",
+   "ar": "القطر بيتحرك الساعة كام؟",
+   "bytes": 15744
+  },
+  {
+   "line": 5,
+   "file": "day15-line005.mp3",
+   "sentence_id": "tr-a1-day15-s05",
+   "fr": "Taksi çağırabilir misin?",
+   "ar": "ممكن تنده تاكسي؟",
+   "bytes": 12288
+  },
+  {
+   "line": 6,
+   "file": "day15-line006.mp3",
+   "sentence_id": "tr-a1-day15-s06",
+   "fr": "Havalimanına gitmek istiyorum.",
+   "ar": "عايز أروح المطار",
+   "bytes": 15552
+  },
+  {
+   "line": 7,
+   "file": "day15-line007.mp3",
+   "sentence_id": "tr-a1-day15-s07",
+   "fr": "Bu otobüs merkeze gidiyor mu?",
+   "ar": "الأتوبيس ده بيروح للوسط؟",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day15-line008.mp3",
+   "sentence_id": "tr-a1-day15-s08",
+   "fr": "Sağa dön.",
+   "ar": "لف يمين",
+   "bytes": 9792
+  },
+  {
+   "line": 9,
+   "file": "day15-line009.mp3",
+   "sentence_id": "tr-a1-day15-s09",
+   "fr": "Sola dön.",
+   "ar": "لف شمال",
+   "bytes": 9024
+  },
+  {
+   "line": 10,
+   "file": "day15-line010.mp3",
+   "sentence_id": "tr-a1-day15-s10",
+   "fr": "Düz git.",
+   "ar": "امشي على طول",
+   "bytes": 9984
+  }
+ ]
+}

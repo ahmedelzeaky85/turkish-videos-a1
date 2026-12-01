@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 14,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day14-line001.mp3",
+   "sentence_id": "tr-a1-day14-s01",
+   "fr": "Sabah altıda uyanıyorum.",
+   "ar": "بصحى الساعة ستة الصبح",
+   "bytes": 14784
+  },
+  {
+   "line": 2,
+   "file": "day14-line002.mp3",
+   "sentence_id": "tr-a1-day14-s02",
+   "fr": "Duş alıyorum.",
+   "ar": "باخد دش",
+   "bytes": 8832
+  },
+  {
+   "line": 3,
+   "file": "day14-line003.mp3",
+   "sentence_id": "tr-a1-day14-s03",
+   "fr": "Kahvaltı yapıyorum.",
+   "ar": "بفطر",
+   "bytes": 12288
+  },
+  {
+   "line": 4,
+   "file": "day14-line004.mp3",
+   "sentence_id": "tr-a1-day14-s04",
+   "fr": "Işe otobüsle gidiyorum.",
+   "ar": "بروح الشغل بالأتوبيس",
+   "bytes": 14592
+  },
+  {
+   "line": 5,
+   "file": "day14-line005.mp3",
+   "sentence_id": "tr-a1-day14-s05",
+   "fr": "Öğlen yemek yiyorum.",
+   "ar": "باكل الغدا الضهر",
+   "bytes": 12864
+  },
+  {
+   "line": 6,
+   "file": "day14-line006.mp3",
+   "sentence_id": "tr-a1-day14-s06",
+   "fr": "Akşam eve dönüyorum.",
+   "ar": "برجع البيت بالليل",
+   "bytes": 13632
+  },
+  {
+   "line": 7,
+   "file": "day14-line007.mp3",
+   "sentence_id": "tr-a1-day14-s07",
+   "fr": "Akşam televizyon izliyorum.",
+   "ar": "بتفرج على التلفزيون بالليل",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day14-line008.mp3",
+   "sentence_id": "tr-a1-day14-s08",
+   "fr": "Saat on bir gibi yatıyorum.",
+   "ar": "بنام حوالي الساعة إحداشر",
+   "bytes": 13824
+  },
+  {
+   "line": 9,
+   "file": "day14-line009.mp3",
+   "sentence_id": "tr-a1-day14-s09",
+   "fr": "Her gün çalışıyorum.",
+   "ar": "بشتغل كل يوم",
+   "bytes": 13824
+  },
+  {
+   "line": 10,
+   "file": "day14-line010.mp3",
+   "sentence_id": "tr-a1-day14-s10",
+   "fr": "Hafta sonu geç kalkıyorum.",
+   "ar": "في الويك إند بصحى متأخر",
+   "bytes": 13632
+  }
+ ]
+}
