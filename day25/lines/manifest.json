@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "tr-a1-day25-s01",
+   "fr": "Banka nerede?",
+   "ar": "فين البنك؟",
+   "bytes": 11328
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "tr-a1-day25-s02",
+   "fr": "Hastane yakın mı?",
+   "ar": "المستشفى قريبة؟",
+   "bytes": 10944
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "tr-a1-day25-s03",
+   "fr": "Postane burada.",
+   "ar": "مكتب البريد هنا",
+   "bytes": 11328
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "tr-a1-day25-s04",
+   "fr": "Şehir merkezi çok kalabalık.",
+   "ar": "وسط البلد زحمة جداً",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "tr-a1-day25-s05",
+   "fr": "Park çok güzel.",
+   "ar": "الحديقة حلوة جداً",
+   "bytes": 12672
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "tr-a1-day25-s06",
+   "fr": "Müze saat kaçta açılıyor?",
+   "ar": "المتحف بيفتح الساعة كام؟",
+   "bytes": 15168
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "tr-a1-day25-s07",
+   "fr": "Cadde çok uzun.",
+   "ar": "الشارع طويل جداً",
+   "bytes": 11904
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "tr-a1-day25-s08",
+   "fr": "Köprüyü geç ve sağa dön.",
+   "ar": "اعدي الكوبري ولف يمين",
+   "bytes": 14784
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "tr-a1-day25-s09",
+   "fr": "Otele yürüyerek gidebilirsin.",
+   "ar": "تقدر تروح الفندق مشي",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "tr-a1-day25-s10",
+   "fr": "Harita var mı?",
+   "ar": "فيه خريطة؟",
+   "bytes": 9792
+  }
+ ]
+}
