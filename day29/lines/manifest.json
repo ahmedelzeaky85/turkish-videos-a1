@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "tr-a1-day29-s01",
+   "fr": "Merhaba, benim adım Ahmet.",
+   "ar": "مرحباً اسمي أحمد",
+   "bytes": 19008
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "tr-a1-day29-s02",
+   "fr": "Mısır'dan geliyorum.",
+   "ar": "أنا جاي من مصر",
+   "bytes": 11712
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "tr-a1-day29-s03",
+   "fr": "İki kardeşim var.",
+   "ar": "عندي أخوين",
+   "bytes": 13248
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "tr-a1-day29-s04",
+   "fr": "Saat sekizde işe gidiyorum.",
+   "ar": "بروح الشغل الساعة تمانية",
+   "bytes": 14784
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "tr-a1-day29-s05",
+   "fr": "Çay içmeyi seviyorum.",
+   "ar": "بحب أشرب شاي",
+   "bytes": 11904
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "tr-a1-day29-s06",
+   "fr": "Bu ne kadar?",
+   "ar": "ده بكام؟",
+   "bytes": 9792
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "tr-a1-day29-s07",
+   "fr": "Anlamıyorum, tekrar eder misin?",
+   "ar": "مش فاهم ممكن تعيد؟",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "tr-a1-day29-s08",
+   "fr": "Yarın hava güzel olacak.",
+   "ar": "بكرة الجو هيبقى حلو",
+   "bytes": 14592
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "tr-a1-day29-s09",
+   "fr": "Türkçe öğrenmek çok eğlenceli.",
+   "ar": "تعلم التركي ممتع جداً",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "tr-a1-day29-s10",
+   "fr": "Yarın görüşürüz!",
+   "ar": "نتقابل بكرة",
+   "bytes": 10368
+  }
+ ]
+}
