@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "tr-a1-day27-s01",
+   "fr": "Pasaportum yanımda.",
+   "ar": "جواز سفري معايا",
+   "bytes": 11904
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "tr-a1-day27-s02",
+   "fr": "Valizim ağır.",
+   "ar": "شنطتي تقيلة",
+   "bytes": 11712
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "tr-a1-day27-s03",
+   "fr": "Uçak saat kaçta kalkıyor?",
+   "ar": "الطيارة بتقوم الساعة كام؟",
+   "bytes": 14592
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "tr-a1-day27-s04",
+   "fr": "Otelde bir odam var.",
+   "ar": "عندي أوضة في الفندق",
+   "bytes": 11328
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "tr-a1-day27-s05",
+   "fr": "Rezervasyonum var.",
+   "ar": "عندي حجز",
+   "bytes": 13824
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "tr-a1-day27-s06",
+   "fr": "İki gece kalacağım.",
+   "ar": "هقعد ليلتين",
+   "bytes": 11904
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "tr-a1-day27-s07",
+   "fr": "Kahvaltı dahil mi?",
+   "ar": "الفطار مشمول؟",
+   "bytes": 13248
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "tr-a1-day27-s08",
+   "fr": "Wi-Fi şifresi nedir?",
+   "ar": "باسورد الواي فاي إيه؟",
+   "bytes": 11712
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "tr-a1-day27-s09",
+   "fr": "Bir harita alabilir miyim?",
+   "ar": "ممكن آخد خريطة؟",
+   "bytes": 12672
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "tr-a1-day27-s10",
+   "fr": "İyi yolculuklar!",
+   "ar": "رحلة سعيدة",
+   "bytes": 10368
+  }
+ ]
+}

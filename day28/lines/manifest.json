@@ -1,0 +1,88 @@
+{
+ "level": "a1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "tr-a1-day28-s01",
+   "fr": "Çok mutluyum.",
+   "ar": "أنا سعيد جداً",
+   "bytes": 10368
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "tr-a1-day28-s02",
+   "fr": "Bugün yorgunum.",
+   "ar": "أنا تعبان النهارده",
+   "bytes": 11904
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "tr-a1-day28-s03",
+   "fr": "Üzgünüm.",
+   "ar": "أنا حزين",
+   "bytes": 10368
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "tr-a1-day28-s04",
+   "fr": "Bence bu güzel.",
+   "ar": "في رأيي ده حلو",
+   "bytes": 12288
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "tr-a1-day28-s05",
+   "fr": "Katılıyorum.",
+   "ar": "موافق",
+   "bytes": 9024
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "tr-a1-day28-s06",
+   "fr": "Katılmıyorum.",
+   "ar": "مش موافق",
+   "bytes": 8832
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "tr-a1-day28-s07",
+   "fr": "Çok heyecanlıyım.",
+   "ar": "أنا متحمس أوي",
+   "bytes": 10944
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "tr-a1-day28-s08",
+   "fr": "Bu film beni güldürdü.",
+   "ar": "الفيلم ده ضحكني",
+   "bytes": 14208
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "tr-a1-day28-s09",
+   "fr": "Sana teşekkür ederim.",
+   "ar": "بشكرك",
+   "bytes": 12288
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "tr-a1-day28-s10",
+   "fr": "Özür dilerim.",
+   "ar": "آسف",
+   "bytes": 10752
+  }
+ ]
+}
